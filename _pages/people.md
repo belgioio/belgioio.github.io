@@ -36,6 +36,8 @@ group_photos:
     caption: Christmas Dinner & Games, Hagaparken, December 2025
   - file: group_marinarium2026.jpg
     caption: KTH Marinarium, Stockholm, November 2026
+  - file: group_climbing2026.jpg
+    caption: Climbing session, Stockholm, November 2026
 ---
 
 <div class="container">
