@@ -136,6 +136,11 @@ ninja.data = [{
           description: "",
           section: "People",handler: () => {
               window.location.href = "/people/emilio-benenati/";
+            },},{id: "people-haoyan-lin",
+          title: 'Haoyan Lin',
+          description: "",
+          section: "People",handler: () => {
+              window.location.href = "/people/haoyan-lin/";
             },},{id: "people-joas-kahlert",
           title: 'Joas Kahlert',
           description: "",
